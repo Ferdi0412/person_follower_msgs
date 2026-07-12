@@ -1,0 +1,5 @@
+# EmbedDetection.srv
+uint32 id
+---
+float32[] embedding
+string error_message
